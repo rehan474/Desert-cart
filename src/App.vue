@@ -53,6 +53,7 @@ export default {
         { name: 'Salted Caramel Brownie', category: 'Brownie', price: 5.5, image: './src/assets/images/image-brownie-desktop.jpg' },
         { name: 'Vanilla Panna Cotta', category: 'Panna Cotta', price: 6.5, image: './src/assets/images/image-panna-cotta-desktop.jpg' }
       ],
+      
       cart: [],
       showOrderPopup: false
     };

@@ -26,7 +26,7 @@
     </div>
 
     <div class="order-summary" v-if="cart.length">
-      <div class="delivery-info"><img src="C:\Users\Alwaysgame\OneDrive\Desktop\javascript\desert cart\src\assets\images\icon-carbon-neutral.svg">This is a <strong>carbon-neutral</strong> delivery</div>
+      <div class="delivery-info"><img src="@\assets\images\icon-carbon-neutral.svg">This is a <strong>carbon-neutral</strong> delivery</div>
       <button class="order-btn" @click="confirmOrder">Confirm Order</button>
     </div>
 

@@ -2,7 +2,7 @@
   <div v-if="show" class="modal-overlay">
     <div class="modal">
       <div class="modal-header">
-        <img src="C:\Users\Alwaysgame\OneDrive\Desktop\javascript\desert cart\src\assets\images\icon-order-confirmed.svg" alt="Success" class="checkmark-img" />
+        <img src="@\assets\images\icon-order-confirmed.svg" alt="Success" class="checkmark-img" />
         <h2 class="order-h2">Order Confirmed</h2>
         <p class="order-p">We hope you enjoy your food!</p>
       </div>
